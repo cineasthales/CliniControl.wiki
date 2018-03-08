@@ -4,7 +4,7 @@ Gifty - Sistema de Controle de Listas de Presentes
 
 **ALUNO**
 
-* Thales Cézar Castro
+Thales Cézar Castro
 
 **ORIENTADOR**
 
